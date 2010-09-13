@@ -24,12 +24,11 @@ In mugene MML, uppercase and lowercase are discriminated (at this point, it diff
 
 MML compiler mugene (the program) can be used in several platforms such as Windows, Mac OS X, GNU/Linux (it requires ECMA CLI runtime such as Mono or .NET Framework).
 
-
-.h2 explaining mugene MML
+h2. Explaining mugene MML
 
 From here, I describe MML as mugene MML.
 
-.h3 MML sample #1: first MML example
+h3. MML sample #1: first MML example
 
 The following is a simple MML example within 1 channel:
 
