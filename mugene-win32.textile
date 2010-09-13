@@ -9,3 +9,6 @@ To (re)build mugene-win.exe, copy this directory under mugene, and run make.
 external libraries:
         porttime.dll, portmidi.dll : from portmidi project, DLL version.
         others are from my project (managed-midi).
+
+screenshot:
+!imageurl!:http://img.f.hatena.ne.jp/images/fotolife/a/atsushieno/20100627/20100627032626.png
