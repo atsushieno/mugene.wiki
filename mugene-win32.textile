@@ -11,4 +11,4 @@ external libraries:
         others are from my project (managed-midi).
 
 screenshot:
-!imageurl!:http://img.f.hatena.ne.jp/images/fotolife/a/atsushieno/20100627/20100627032626.png
+<img src="http://img.f.hatena.ne.jp/images/fotolife/a/atsushieno/20100627/20100627032626.png" />
