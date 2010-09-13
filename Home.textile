@@ -1,1 +1,8 @@
-Welcome to the mugene wiki!
+mugene is a music macro language (MML) compiler to generate standard midi format files (SMFs). It has been somewhat extended to also generate "Vocaloid" song files.
+
+The MML syntax is somewhat formalized in MMLSpec.txt included in dists, and also briefly explained at [[Introduction to mugene MML]].
+
+----
+mugeneは標準MIDIフォーマット(SMF)のファイルを生成するmusic macro language (MML)コンパイラです。また、"Vocaloid"の歌唱ファイルを作成できるよう、多少機能拡張されています。
+
+MML文法は、配布アーカイブ内の MMLSpec.txt で多少formal syntaxとして定義されており、また [[mugene MML入門]] でも簡単に説明されています。
