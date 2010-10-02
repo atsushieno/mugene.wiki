@@ -11,7 +11,7 @@ VSQ support is almost only for Japanese, but if you are interested, a brief synt
 ----
 mugeneは標準MIDIフォーマット(SMF)のファイルを生成するmusic macro language (MML)コンパイラです。また、"Vocaloid"の歌唱ファイルを作成できるよう、多少機能拡張されています。
 
-MML文法は、配布アーカイブ内の MMLSpec.txt で多少formal syntaxとして定義されており、また [[mugene MML入門]] でも簡単に説明されています。
+MML文法は、配布アーカイブ内の MMLSpec.txt で多少formal syntaxとして定義されており、また [[mugene-users-guide-ja]] でも簡単に説明されています。
 
 ソースパッケージはGNU/LinuxあるいはMacのプラットフォーム用に作られていますが、Windows上でも実行可能です（.NET Frameworkに依存）。GNU/Linuxプラットフォームでは、configure/make/make install を行って、"mugene" [mmlファイル名] を実行します。Windows上では、バイナリアーカイブをダウンロードして展開し、mugene.exe ..\mml\default-macro.mml ..\mml\gs-sysex.mml ..\mml\drum-part.mml ..\nrpn-gs-xg.mml [mmlファイル名] を実行します。長ったらしいコマンドラインを省略するバッチファイルを作った方がいいかもしれません。
 
