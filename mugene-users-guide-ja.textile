@@ -226,7 +226,7 @@ MMLでは、発音命令および休符命令が実行されると、次の命�
 :書式:
 - __LET [identifier], [value]
 
-[identifier]の名前と[value]の値で変数を設定します。設定された変数は <a href="mml_operator_dollar">演算子 $</a> によって参照できます。
+[identifier]の名前と[value]の値で変数を設定します。設定された変数は mml_operator_dollar 演算子 $ によって参照できます。
 
 <h3>__STORE : バッファ追加</h3>
 
